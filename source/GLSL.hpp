@@ -140,7 +140,7 @@ namespace Langulus::CTTI
    };
 
    /// Rule for serializing GLSL to Text. Wraps it in GLSL{} symbols.         
-   template<>
+   /*template<>
    struct SerializationRule<Annies::Text, GLSL> {
       using S = Serializer<Annies::Text>;
       using Context = typename S::Context;
@@ -151,7 +151,7 @@ namespace Langulus::CTTI
          out += item;
          out += Serial::CloseCode.Token;
       }
-   };
+   };*/
 }
 
 namespace Langulus
