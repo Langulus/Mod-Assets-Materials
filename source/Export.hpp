@@ -42,3 +42,6 @@ namespace Nodes
    struct Transform;
    struct Value;
 }
+
+// LOCAL (not upstream): reflect member-function verbs as abilities
+#include <Langulus/LocalMemberAbilities.hpp>
