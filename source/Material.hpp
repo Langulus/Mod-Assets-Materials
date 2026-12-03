@@ -45,6 +45,7 @@ public:
    Material(Things::ArtModule const*, Neat const&);
    ~Material();
 
+   void Teardown() override;
    void Refresh() override {}
    bool Generate(TMeta, size_t = 0) override;
 

@@ -58,6 +58,14 @@ Material::~Material() {
    //mDescriptor.Reset(); //should be done automatically on teardown?
 }
 
+/// First stage destruction
+void Material::Teardown() {
+   mRoot.Detach();
+   mDataListMap.Reset();
+   ProducedFrom<Things::ArtModule>::Teardown();
+   Things::Part::Teardown();
+}
+
 /// Create nodes inside the material                                          
 ///   @param verb creation verb                                               
 void Material::Create(Verb& verb) {
